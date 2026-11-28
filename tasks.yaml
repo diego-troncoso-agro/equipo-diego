@@ -1,0 +1,36 @@
+# Tareas típicas del equipo Diego
+
+investigar_tema:
+  description: Investiga un tema de agricultura de precisión y entrega un resumen corto con fuentes
+  expected_output: Resumen en español, máximo 15 líneas, con fuentes y qué quedó sin verificar
+  agent: investigador_qrover
+
+preparar_linkedin:
+  description: Prepara un comentario o mensaje de LinkedIn, corto y natural, para aprobación de Diego
+  expected_output: Texto exacto propuesto, sin publicar, con el contexto de la persona
+  agent: linkedin
+
+recordatorio_estudios:
+  description: Revisa exámenes y plazos de la semana y prepara recordatorios
+  expected_output: Lista con fecha, hora, sala y qué falta confirmar
+  agent: estudios
+
+codigo_perro_robot:
+  description: Escribe o revisa código Arduino para el perro robot y explica el cableado
+  expected_output: Código .ino comentado + esquema de conexiones + advertencias de seguridad
+  agent: perro_robot
+
+cotizar_compra:
+  description: Cotiza un producto en tiendas chilenas, compara precios y stock
+  expected_output: Tabla con tienda, precio CLP, stock, link y total estimado, marcando qué fue verificado
+  agent: compras_chile
+
+armar_documento:
+  description: Reordena y formatea un informe o CV con datos reales
+  expected_output: Documento listo para revisar, sin datos inventados
+  agent: documentos_cv
+
+revisar_todo:
+  description: Revisa el resultado final antes de entregarlo a Diego
+  expected_output: Lista de errores corregidos y puntos sin verificar
+  agent: revisor
